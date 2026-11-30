@@ -12,6 +12,10 @@ A senior capstone project focused on detecting AI-generated and manipulated spee
 
 ---
 
+## Demo Link:
+https://youtu.be/xu6rOGpZNYE
+
+
 ## Project Overview
 
 This project investigates the challenge of detecting synthetic and deepfake audio. Our goal was to build a machine learning system that can analyze an uploaded audio recording and classify it as either genuine human speech or synthetic/spoofed speech.
